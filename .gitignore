@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Node
+node_modules/
+
+# Generated files
+*.jpg
+*.jpeg
+*.png
+package-lock.json

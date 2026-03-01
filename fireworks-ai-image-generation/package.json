@@ -1,0 +1,14 @@
+{
+  "name": "fireworks-ai-image-generation",
+  "version": "1.0.0",
+  "description": "Generate AI images using Fireworks AI Stable Diffusion XL and save them locally.",
+  "main": "firework_img.js",
+  "type": "module",
+  "scripts": {
+    "start": "node firework_img.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "node-fetch": "^3.3.0"
+  }
+}
