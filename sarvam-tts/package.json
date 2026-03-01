@@ -1,0 +1,14 @@
+{
+  "name": "sarvam-tts",
+  "version": "1.0.0",
+  "description": "Stream Text-to-Speech audio using Sarvam AI and save it as an MP3 file.",
+  "main": "sarvam.js",
+  "type": "module",
+  "scripts": {
+    "start": "node sarvam.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "node-fetch": "^3.3.0"
+  }
+}

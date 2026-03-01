@@ -10,6 +10,7 @@ Every folder is a **self-contained project** with its own README, setup steps, a
 | # | Project | Description |
 |---|---------|-------------|
 | 1 | [🎨 Fireworks AI — Image Generation](./fireworks-ai-image-generation/) | Generate AI images with Stable Diffusion XL and save locally |
+| 2 | [🔊 Sarvam AI — Streaming Text-to-Speech](./sarvam-tts/) | Convert text to Hindi/Indian-language speech and save as MP3 |
 
 > More projects coming soon...
 
